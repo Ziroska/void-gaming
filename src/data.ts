@@ -1,0 +1,8 @@
+export type Game={id:string;title:string;genre:string;tag:string;description:string;image:string};
+const photo=(id:string)=>'https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w=1400&q=85';
+export const games:Game[]=[
+{id:'echo',title:'ECHO / ZERO',genre:'RPG',tag:'01 — In development',description:'Explore a fractured civilization beyond the edge of known space. Discover lost histories and decide what survives.',image:photo('1446776811953-b23d57bd21aa')},
+{id:'neon',title:'NEON ASH',genre:'Action',tag:'02 — Concept',description:'Navigate a rain-soaked metropolis where speed, precision and improvisation define every encounter.',image:photo('1519608487953-e999c86e7455')},
+{id:'hollow',title:'THE HOLLOW',genre:'Horror',tag:'03 — Concept',description:'An atmospheric mystery set in an abandoned forest. Follow strange signals and uncover what lies beneath.',image:photo('1511497584788-876760111969')},
+{id:'drift',title:'DRIFT',genre:'Adventure',tag:'04 — Concept',description:'Cross remote landscapes in a quiet journey about discovery, solitude and the places we call home.',image:photo('1464822759023-fed622ff2c3b')}];
+export const news=[{date:'2026.11.20',title:'Building the world of ECHO / ZERO',body:'A concept development note on environmental storytelling, exploration and the visual language of distant worlds.'},{date:'2026.10.12',title:'Introducing the VOID universe',body:'Four fictional game concepts, each exploring a different genre and atmosphere.'},{date:'2026.09.04',title:'Our approach to atmosphere',body:'A design journal about lighting, sound and the relationship between player and environment.'}];
